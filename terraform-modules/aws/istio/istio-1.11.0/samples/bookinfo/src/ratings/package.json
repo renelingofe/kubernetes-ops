@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "start": "node ratings.js"
+    "start": "node init && node ratings.js"
   },
   "dependencies": {
     "httpdispatcher": "1.0.0",
